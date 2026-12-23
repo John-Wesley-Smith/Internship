@@ -1,0 +1,438 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+  font-family: Arial, sans-serif;
+  background-color: #333;
+  line-height: 1.7;
+}
+
+h1,
+h2,
+h3 {
+  font-family: 'Abril Fatface', Times, serif;
+}
+
+img{
+  max-width: 100%;
+  display: block;
+}
+
+.container{
+  width: 85%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 10;
+  padding: 30px 0;
+}
+
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 30px;
+  font-weight: bold;
+  color: white;
+  text-decoration: none;
+  letter-spacing: 3px;
+}
+
+.menu summary {
+  cursor: pointer;
+  list-style: none;
+}
+
+.menu summary span {
+  display: block;
+  width: 30px;
+  height: 3px;
+  background: white;
+  margin: 6px 0;
+}
+
+.menu-links {
+  position: absolute;
+  right: 7.5%;
+  top: 85px;
+  background: white;
+  padding: 25px;
+  min-width: 200px;
+}
+
+.menu-links a {
+  display: block;
+  padding: 10px;
+  text-decoration: none;
+  color: #333;
+}
+
+.menu-links a:hover {
+  color: #65c0ba;
+}
+
+.hero {
+  min-height: 100vh;
+
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.25),
+      rgba(0, 0, 0, 0.25)),
+    url("../images/hero.jpg");
+  
+  background-size: cover;
+  background-position: center;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  position: relative;
+  text-align: center;
+  color: white; 
+}
+
+.hero-content h1 {
+  font-size: 70px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.hero-content p {
+  font-size: 20px;
+  margin-bottom: 30px;
+}
+
+.hero-btn {
+  display: inline-block;
+  padding: 15px 30px;
+
+  border: 2px solid white;
+  border-radius: 5px;
+
+  color: white;
+  text-decoration: none;
+
+  letter-spacing: 2px;
+}
+
+.hero-btn:hover {
+  background: white;
+  color: black;
+}
+
+.scroll-down {
+  position: absolute;
+  bottom: 30px;
+
+  color: white;
+  text-decoration: none;
+  letter-spacing: 2px;
+}
+
+.section-padding {
+  padding: 100px 0;
+}
+
+.welcome {
+  background: white;
+}
+
+.welcome-container {
+  display: flex;
+  align-items: center;
+  gap: 60px;
+}
+
+.welcome-image,
+.welcome-content {
+  width: 50%;
+}
+
+.welcome-image img {
+  width: 100%;
+  height: 550px;
+  object-fit: cover;
+}
+
+.welcome-content h2 {
+  font-size: 35px;
+  margin-bottom: 25px;
+}
+
+.welcome-content p {
+  color: #777;
+  margin-bottom: 20px;
+}
+
+.video-link {
+  display: inline-block;
+  margin-top: 20px;
+  color: #65c0ba;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.experience {
+  background: #f8f9fa;
+}
+
+.section-heading {
+  max-width: 700px;
+  margin: 0 auto 60px;
+  text-align: center;
+}
+
+.section-heading h2 {
+  font-size: 38px;
+  margin-bottom: 20px;
+}
+
+.section-heading p {
+  color: #777;
+}
+
+.experience-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 50px 30px;
+}
+
+.experience-card {
+  text-align: center;
+}
+
+.feature-icon {
+  font-size: 50px;
+  margin-bottom: 20px;
+}
+
+.experience-card h3 {
+  font-size: 22px;
+  margin-bottom: 15px;
+}
+
+.experience-card p {
+  color: #777;
+}
+
+.tour-management{
+  background: whitesmoke;
+}
+
+.tour-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.tour-image {
+  overflow: hidden;
+}
+
+.tour-image img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.tour-image:hover img {
+  transform: scale(1.05);
+}
+
+.blog {
+  background: #65c0ba;
+}
+
+.blog .section-heading h2 {
+  color: white;
+}
+
+.blog .section-heading p {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.blog-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.blog-card {
+  background: white;
+}
+
+.blog-card img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+}
+
+.blog-content {
+  padding: 30px;
+}
+
+.blog-date {
+  color: #999;
+  font-size: 13px;
+}
+
+.blog-content h3 {
+  font-size: 23px;
+  margin: 15px 0;
+}
+
+.blog-content h3 a {
+  color: #222;
+  text-decoration: none;
+}
+
+.blog-content p {
+  color: #777;
+}
+
+.testimonials {
+  background: #f8f9fa;
+}
+
+.testimonial-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 35px;
+}
+
+.testimonial-card img {
+  width: 75px;
+  height: 75px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin-bottom: 25px;
+}
+
+.testimonial-card blockquote {
+  font-size: 18px;
+  font-style: italic;
+  color: #555;
+  margin-bottom: 20px;
+}
+
+.testimonial-card p {
+  color: #999;
+  font-style: italic;
+}
+
+.destinations{
+    background: #f8f9fa;
+  }
+
+.destination-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+}
+
+.destination-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  margin-bottom: 15px;
+}
+
+.destination-card h3 {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.destination-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.destination-info span {
+  color: #65c0ba;
+}
+
+.destination-info small {
+  color: #999;
+}
+
+.footer {
+  background: #1a1a1a;
+  color: white;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 40px;
+}
+
+.footer h3 {
+  font-size: 18px;
+  margin-bottom: 25px;
+}
+
+.footer ul {
+  list-style: none;  
+}
+
+.footer li {
+  margin-bottom: 12px;
+  font-size: 16px;
+}
+
+.footer a {
+  color: #999;
+  text-decoration: none;
+}
+
+.footer a:hover {
+  color: white;
+}
+
+.footer p {
+  color: #999;
+  margin-bottom: 15px;
+}
+
+.footer form {
+  display: flex;
+  border-bottom: 1px solid #555;
+}
+
+.footer input {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: white;
+}
+
+.footer button {
+  padding: 10px;
+  border: none;
+  background: transparent;
+  color: white;
+  cursor: pointer;
+}
+
+.copyright {
+  border-top: 1px solid #333;
+  text-align: center;
+  margin-top: 70px;
+  padding-top: 30px;
+}

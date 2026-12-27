@@ -5,7 +5,7 @@
 }
 
 body{
-  font-family: "Mukta Mahee", arial, sans-serif;
+  font-family: "Mukta Mahee", Arial, sans-serif;
   background-color: #333;
   line-height: 1.7;
 }
@@ -31,7 +31,7 @@ img{
   left: 0;
   width: 100%;
   z-index: 10;
-  padding-top: 63px;  
+  padding-top: 50px;  
 }
 
 .nav-container {
@@ -41,7 +41,7 @@ img{
 }
 
 .logo {
-  font-size: 38px;
+  font-size: 30px;
   font-weight: bold;
   font-family: 'Abril Fatface', Times, serif;
   color: white;
@@ -56,10 +56,10 @@ img{
 
 .menu summary span {
   display: block;
-  width: 50px;
+  width: 40px;
   height: 3px;
   background: rgb(255, 255, 255);
-  margin-top: 10px; 
+  margin-top: 8px; 
 }
 
 #middle-span {
@@ -108,26 +108,26 @@ img{
 }
 
 .hero-content h1 {
-  font-size: 100px;
+  font-size: 80px;
   font-weight: bold;  
 }
 
 .hero-content{
-  margin-bottom: 36px;
+  margin-bottom: 30px;
 }
 
 .hero-content p {
-  font-size: 38px;
+  font-size: 30px;
   margin-top: -10px;
-  margin-bottom: 70px;  
+  margin-bottom: 55px;  
   font-family: "Mukta Mahee",arial, sans-serif;
   font-weight: 200;
 }
 
 .hero-btn {
   display: inline-block;
-  padding: 19px 38px;
-  font-size: 20px;
+  padding: 16px 30px;
+  font-size: 15px;
 
   border: 2px solid white;
   border-radius: 5px;
@@ -153,7 +153,7 @@ img{
 }
 
 .section-padding {
-  padding: 200px 240px;
+  padding: 200px 190px;
 }
 
 .welcome {
@@ -163,17 +163,24 @@ img{
 .welcome-container {
   display: flex;
   align-items: center;
-  gap: 80px;
+  gap: 10px;
 }
 
+.welcome-image{
+  width: 49%;
+}
+
+.welcome-content{
+  width: 45%;
+  margin-left: 45px;
+}
 
 .welcome-image img {
-  width: 2100px;   
-
+  width: 100%;   
 }
 
 .welcome-content h2 {
-  font-size: 40px;
+  font-size: 32px;
   margin-bottom: 25px;
   font-weight: 200;
 }
@@ -181,7 +188,7 @@ img{
 .welcome-content p {
   color: #777;
   margin-bottom: 20px;
-  font-size: 23px;
+  font-size: 18px;
   font-weight: 200;
 }
 
@@ -191,21 +198,22 @@ img{
   color: #0062cc;
   font-weight: bold;
   text-decoration: none;
-  font-size: 25px;
+  font-size: 18px;
+  letter-spacing: 2px;
 }
 
 .watch-btn{
   background-color: white;
   border-radius: 100%;
-  padding-top: 15px;
-  padding-bottom: 15px;
-  padding-left: 25px;
-  padding-right: 20px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  padding-left: 20px;
+  padding-right: 15px;
   border: #efe8e8 3px solid;
-  font-size: 25px;
+  font-size: 18px;
   color: #0062cc;
   font-weight: 600;
-  margin-right: 20px
+  margin-right: 10px;
 }
 
 .watch-btn:hover{

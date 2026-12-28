@@ -75,13 +75,6 @@ img{
   min-width: 200px;
 }
 
-.menu-links a {
-  display: block;
-  padding: 10px;
-  text-decoration: none;
-  color: #333;
-}
-
 .menu-links a:hover {
   color: #65c0ba;
 }
@@ -537,6 +530,8 @@ img{
 .footer {
   background: #1a1a1a;
   color: white;
+  padding: 126px 190px;
+  min-height: 100vh;
 }
 
 .footer-grid {
@@ -548,6 +543,7 @@ img{
 .footer h3 {
   font-size: 18px;
   margin-bottom: 25px;
+  font-weight: 200;
 }
 
 .footer ul {
@@ -557,25 +553,40 @@ img{
 .footer li {
   margin-bottom: 12px;
   font-size: 16px;
+  font-weight: 200;
 }
 
 .footer a {
-  color: #999;
+  color: #ffffffb3;;
   text-decoration: none;
+  font-size: 18px;
+  font-weight: 200;
 }
 
 .footer a:hover {
-  color: white;
+  color: white;  
 }
 
 .footer p {
   color: #999;
   margin-bottom: 15px;
+  font-size: 18px;
+  font-weight: 200;
+}
+
+.footer .d-block{
+  display: block;
+  font-style: italic;
+  color: white;
 }
 
 .footer form {
   display: flex;
   border-bottom: 1px solid #555;
+}
+
+.footer ::placeholder{
+  color:#444444;
 }
 
 .footer input {
@@ -584,20 +595,92 @@ img{
   border: none;
   outline: none;
   background: transparent;
+  font-style: italic;
+  font-weight: 600;
   color: white;
 }
 
 .footer button {
   padding: 10px;
   border: none;
-  background: transparent;
-  color: white;
+  background: transparent;;
   cursor: pointer;
 }
+
+
+.send-icon {
+  display: inline-block;
+  width: 25px;
+  height: 25px;
+  background: center / contain no-repeat url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800px%22%20height%3D%22800px%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%3E%0A%3Cpath%20d%3D%22M20.33%203.66996C20.1408%203.48213%2019.9035%203.35008%2019.6442%203.28833C19.3849%203.22659%2019.1135%203.23753%2018.86%203.31996L4.23%208.19996C3.95867%208.28593%203.71891%208.45039%203.54099%208.67255C3.36307%208.89471%203.25498%209.16462%203.23037%209.44818C3.20576%209.73174%203.26573%2010.0162%203.40271%2010.2657C3.5397%2010.5152%203.74754%2010.7185%204%2010.85L10.07%2013.85L13.07%2019.94C13.1906%2020.1783%2013.3751%2020.3785%2013.6029%2020.518C13.8307%2020.6575%2014.0929%2020.7309%2014.36%2020.73H14.46C14.7461%2020.7089%2015.0192%2020.6023%2015.2439%2020.4239C15.4686%2020.2456%2015.6345%2020.0038%2015.72%2019.73L20.67%205.13996C20.7584%204.88789%2020.7734%204.6159%2020.7132%204.35565C20.653%204.09541%2020.5201%203.85762%2020.33%203.66996ZM4.85%209.57996L17.62%205.31996L10.53%2012.41L4.85%209.57996ZM14.43%2019.15L11.59%2013.47L18.68%206.37996L14.43%2019.15Z%22%20fill%3D%22%23000000%22%2F%3E%0A%3C%2Fsvg%3E");
+  filter: brightness(0) invert(1);
+}
+
 
 .copyright {
   border-top: 1px solid #333;
   text-align: center;
   margin-top: 70px;
   padding-top: 30px;
+}
+
+.copyright span{
+  color: #ffffff80;
+}
+
+
+.heart svg{
+  width: 15px;
+  height: 15px;   
+  margin-left: 5px;
+  margin-right: 5px;
+}
+
+.heart svg use {
+  width: 100%;
+  height: 100%;
+}
+
+.social-media{
+  display: flex;
+  height: 50px;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+.social-media a {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.social-media svg{
+  width: 30px;
+  height: 30px;
+}
+
+.social-media .youtube svg {
+  width: 50px;
+  height: 50px;
+}
+
+.social-media .facebook svg {
+  width: 50px;
+  height: 40px;
+  margin-right: -10px;
+}
+
+.social-media svg use{
+  width: 100%;
+  height: 100%;
+}
+
+.service-icon-x {
+  width: 25px;
+  height: 25px;
+  background-color: #ffffffb3;
+
+  -webkit-mask: url("../images/x.svg") center / contain no-repeat;
+  mask: url("../images/x.svg") center / contain no-repeat;
 }
